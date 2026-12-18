@@ -1,0 +1,13 @@
+name: scala-steward
+on:
+  workflow_dispatch:
+jobs:
+  steward:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: scala-steward-org/scala-steward-action@v2
+        with:
+          github-token: ${{ secrets.STEWARD_TOKEN }}
+          author-email: steward@mercurievv-org.invalid
+          author-name: Scala Steward
