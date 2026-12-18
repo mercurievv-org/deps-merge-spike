@@ -6,3 +6,5 @@ object Hello {
 }
 
 object Extras1A { val v = 1 }
+
+object Extras2A { val v = 1 }
