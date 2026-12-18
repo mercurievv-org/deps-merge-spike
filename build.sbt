@@ -5,7 +5,7 @@ lazy val root = (project in file("."))
     name := "deps-merge-spike",
     libraryDependencies ++= Seq(
       "org.typelevel" %% "cats-core"   % "2.9.0",
-      "io.circe"      %% "circe-core"  % "0.14.5",
+      "io.circe"      %% "circe-core"  % "0.14.6",
       "org.slf4j"      % "slf4j-api"   % "2.0.7",
       "org.scalameta" %% "munit"       % "0.7.29" % Test
     )
