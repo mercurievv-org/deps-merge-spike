@@ -1,6 +1,6 @@
 import cats.syntax.all._
 
 object Hello {
-  def greet(name: String): String = s"Hello, $name"
+  def greet(name: String): String = s"Hello, $name!"
   def both(a: Option[Int], b: Option[Int]): Option[Int] = (a, b).mapN(_ + _)
 }
